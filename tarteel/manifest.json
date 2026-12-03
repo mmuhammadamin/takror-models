@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "model": "tarteel-ai/whisper-base-ar-quran (Apache-2.0), q8_0 + Core ML encoder",
+ "files": [
+  {
+   "path": "ggml-tarteel-base-encoder.mlmodelc/analytics/coremldata.bin",
+   "size": 243
+  },
+  {
+   "path": "ggml-tarteel-base-encoder.mlmodelc/coremldata.bin",
+   "size": 380
+  },
+  {
+   "path": "ggml-tarteel-base-encoder.mlmodelc/metadata.json",
+   "size": 1794
+  },
+  {
+   "path": "ggml-tarteel-base-encoder.mlmodelc/model.mil",
+   "size": 63513
+  },
+  {
+   "path": "ggml-tarteel-base-encoder.mlmodelc/weights/weight.bin",
+   "size": 82370752
+  },
+  {
+   "path": "ggml-tarteel-base-q8_0.bin",
+   "size": 81768585
+  }
+ ]
+}
